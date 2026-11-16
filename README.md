@@ -31,10 +31,18 @@ audio formats, and so on.
 
 ## Install
 
+```bash
+brew install --cask atuuuuuuu/tap/convrt
+```
+
+Then follow steps 3 and 4 below. Or install by hand:
+
 1. Download `Convrt-macOS.zip` from the [latest release](https://github.com/atuuuuuuu/Convrt/releases/latest)
    (macOS 13 or later, Apple silicon and Intel).
 2. Unzip it and move **Convrt** to Applications.
-3. The release is not notarized, so the first time, **right-click Convrt → Open → Open**.
+3. Convrt isn't notarized by Apple (that needs a paid developer account), so macOS stops it the first time.
+   Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to the Convrt message,
+   then confirm. You only do this once. (On macOS 13 and 14, **right-click Convrt → Open → Open** also works.)
 4. Allow **Accessibility** (called **Device Control and Data Access** on macOS 27 and later) and **Input Monitoring** when asked (menu bar icon → *Check Permissions…*), then restart Convrt.
    These let it notice Shift while you drag. If macOS keeps asking, use *Reset Permissions…* in the menu once.
    Rather not grant them? The **Drop Zone** window (menu bar → *Drop Zone…*) gives you the same wheels with no permissions.
@@ -151,3 +159,6 @@ trimming audio. Ideas and pull requests are welcome; please run `Scripts/test.sh
 [MIT](LICENSE)
 
 If Convrt saves you a few clicks, a ⭐ on the repo helps other Mac users find it.
+
+Also by atu: **[Scrollr](https://github.com/atuuuuuuu/Scrollr)**, natural scrolling for your trackpad and normal
+scrolling for your mouse, at the same time.
