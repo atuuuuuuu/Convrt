@@ -160,5 +160,11 @@ trimming audio. Ideas and pull requests are welcome; please run `Scripts/test.sh
 
 If Convrt saves you a few clicks, a ⭐ on the repo helps other Mac users find it.
 
-Also by atu: **[Wheelie](https://github.com/atuuuuuuu/Wheelie)**, natural scrolling for your trackpad and normal
-scrolling for your mouse, at the same time.
+## More by atu
+
+- [Wheelie](https://github.com/atuuuuuuu/Wheelie): reverse your mouse wheel and keep your trackpad natural. macOS.
+- [Ejectr](https://github.com/atuuuuuuu/Ejectr): tells you which app is stopping a drive from ejecting. macOS.
+- [Crispwall](https://github.com/atuuuuuuu/crispwall): make any picture a sharp wallpaper for your exact screen.
+- [Hookline](https://github.com/atuuuuuuu/hookline): see the parts of every song on Spotify's progress bar and loop any part.
+- [Unpacked](https://github.com/atuuuuuuu/unpacked): explore your Spotify, Instagram and YouTube data exports in the browser.
+- [Humanizer](https://github.com/atuuuuuuu/humanizer): find the sentences that read machine-made and rewrite only those.
