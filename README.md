@@ -160,5 +160,5 @@ trimming audio. Ideas and pull requests are welcome; please run `Scripts/test.sh
 
 If Convrt saves you a few clicks, a ⭐ on the repo helps other Mac users find it.
 
-Also by atu: **[Scrollr](https://github.com/atuuuuuuu/Scrollr)**, natural scrolling for your trackpad and normal
+Also by atu: **[Wheelie](https://github.com/atuuuuuuu/Wheelie)**, natural scrolling for your trackpad and normal
 scrolling for your mouse, at the same time.
