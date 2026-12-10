@@ -23,6 +23,11 @@ Everything happens on your Mac: no network, no accounts. An open-source take on
 </div>
 
 <div align="center">
+  <a href="assets/convrt-intro.mp4"><img src="assets/convrt-intro-poster.jpg" alt="Convrt intro video: a 23-second animated overview. Click to watch." width="100%"></a>
+  <br><sub>Intro video, 23 s: <a href="assets/convrt-intro.mp4">16:9</a> · <a href="assets/convrt-intro-vertical.mp4">9:16</a>. Made in code with <a href="video">Remotion</a>.</sub>
+</div>
+
+<div align="center">
   <img src="assets/wheels.png" alt="The Convert, Tools and Actions wheels" width="100%">
 </div>
 

@@ -1,0 +1,23 @@
+{
+  "name": "convrt-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Convrt out/convrt-intro.mp4 --crf=18",
+    "render:vertical": "remotion render src/index.ts ConvrtVertical out/convrt-intro-vertical.mp4 --crf=18",
+    "sheet": "remotion still src/index.ts ConvrtSheet out/convrt-sheet.png --scale=1.5"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@remotion/cli": "4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}
